@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=crossAir
+Comment=Customize and display a crosshair overlay
+Exec=crossair
+Icon=crossair
+Terminal=false
+Categories=Utility;

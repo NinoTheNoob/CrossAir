@@ -1,0 +1,18 @@
+pkgname=crossair
+pkgver=1.1.0
+pkgrel=1
+pkgdesc='Customizable desktop crosshair overlay for X11'
+arch=('any')
+url='https://github.com/NinoTheNoob/CrossAir'
+depends=('python' 'python-pyqt5')
+source=("crossair-${pkgver}.tar.gz")
+sha256sums=('CHECKSUM')
+
+package() {
+    cd "$srcdir/crossair-$pkgver"
+    install -Dm755 crossair "$pkgdir/usr/bin/crossair"
+    install -Dm644 crossair.py "$pkgdir/usr/share/crossair/crossair.py"
+    install -Dm644 MintPulse.gif "$pkgdir/usr/share/crossair/MintPulse.gif"
+    install -Dm644 crossair.desktop "$pkgdir/usr/share/applications/crossair.desktop"
+    install -Dm644 crossAir.png "$pkgdir/usr/share/icons/hicolor/128x128/apps/crossair.png"
+}
